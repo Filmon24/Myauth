@@ -23,7 +23,7 @@ export default function App() {
 
 
   if (loading) {
-    return <p>Loading...</p>;
+    return <p>Loading ...</p>;
   }
 
   return (
@@ -59,6 +59,7 @@ function AuthForms() {
       <h2>Sign Up</h2>
       <SignUp />
       <hr />
+      <h3>Or</h3>
       <h2>Login with Google</h2>
        <GoogleLogin />
     </div>
