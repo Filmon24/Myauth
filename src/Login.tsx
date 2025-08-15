@@ -42,7 +42,7 @@ function Login() {
         onChange={(e) => setPassword(e.target.value)}
         placeholder="Password"
       />
-      <button type="submit">Log In</button>
+      <button  type="submit">Log In</button>
     </form>
   );
 }
